@@ -54,13 +54,13 @@ Stats provided by:
 ### Most Cloned (14 day stats)
 1. [Quadband_Card_Studio](https://github.com/hamspiced/Quadband_Card_Studio) - 🔄 305
 1. [piglet](https://github.com/hamspiced/piglet) - 🔄 280
-1. [hamspiced](https://github.com/hamspiced/hamspiced) - 🔄 206
-1. [NFC-Resonant-Frequency-Amplifier](https://github.com/hamspiced/NFC-Resonant-Frequency-Amplifier) - 🔄 23
-1. [The_Henthorne_Display](https://github.com/hamspiced/The_Henthorne_Display) - 🔄 12
+1. [hamspiced](https://github.com/hamspiced/hamspiced) - 🔄 203
+1. [NFC-Resonant-Frequency-Amplifier](https://github.com/hamspiced/NFC-Resonant-Frequency-Amplifier) - 🔄 26
+1. [The_Henthorne_Display](https://github.com/hamspiced/The_Henthorne_Display) - 🔄 13
 1. [SplitFlapCounter](https://github.com/hamspiced/SplitFlapCounter) - 🔄 11
 1. [HID-Arduino-ESP32-AccessController](https://github.com/hamspiced/HID-Arduino-ESP32-AccessController) - 🔄 10
+1. [MichTastic_Node](https://github.com/hamspiced/MichTastic_Node) - 🔄 9
 1. [nano-VNA-Resonance-Antenna](https://github.com/hamspiced/nano-VNA-Resonance-Antenna) - 🔄 9
-1. [MichTastic_Node](https://github.com/hamspiced/MichTastic_Node) - 🔄 8
 1. [What-Is-This-Thing-I-Found](https://github.com/hamspiced/What-Is-This-Thing-I-Found) - 🔄 6
 1. [8x32_WOPR_Display_With_IG_and_YT_Follower_Counter](https://github.com/hamspiced/8x32_WOPR_Display_With_IG_and_YT_Follower_Counter) - 🔄 4
 1. [Badger2040Scripts](https://github.com/hamspiced/Badger2040Scripts) - 🔄 4
@@ -70,23 +70,23 @@ Stats provided by:
 
 ### Most Viewed (14 day stats)
 1. [piglet](https://github.com/hamspiced/piglet) - 👁️‍🗨️ 438
-1. [NFC-Resonant-Frequency-Amplifier](https://github.com/hamspiced/NFC-Resonant-Frequency-Amplifier) - 👁️‍🗨️ 38
-1. [MichTastic_Node](https://github.com/hamspiced/MichTastic_Node) - 👁️‍🗨️ 29
+1. [NFC-Resonant-Frequency-Amplifier](https://github.com/hamspiced/NFC-Resonant-Frequency-Amplifier) - 👁️‍🗨️ 40
 1. [Quadband_Card_Studio](https://github.com/hamspiced/Quadband_Card_Studio) - 👁️‍🗨️ 26
+1. [MichTastic_Node](https://github.com/hamspiced/MichTastic_Node) - 👁️‍🗨️ 23
 1. [HID-Arduino-ESP32-AccessController](https://github.com/hamspiced/HID-Arduino-ESP32-AccessController) - 👁️‍🗨️ 22
 1. [hamspiced](https://github.com/hamspiced/hamspiced) - 👁️‍🗨️ 8
 1. [The_Henthorne_Display](https://github.com/hamspiced/The_Henthorne_Display) - 👁️‍🗨️ 8
 1. [SplitFlapCounter](https://github.com/hamspiced/SplitFlapCounter) - 👁️‍🗨️ 6
 1. [What-Is-This-Thing-I-Found](https://github.com/hamspiced/What-Is-This-Thing-I-Found) - 👁️‍🗨️ 4
 1. [8x32_WOPR_Display_With_IG_and_YT_Follower_Counter](https://github.com/hamspiced/8x32_WOPR_Display_With_IG_and_YT_Follower_Counter) - 👁️‍🗨️ 4
-1. [ActiveProjects](https://github.com/hamspiced/ActiveProjects) - 👁️‍🗨️ 2
 1. [Badger2040Scripts](https://github.com/hamspiced/Badger2040Scripts) - 👁️‍🗨️ 1
 1. [DiscordTOS](https://github.com/hamspiced/DiscordTOS) - 👁️‍🗨️ 1
+1. [ActiveProjects](https://github.com/hamspiced/ActiveProjects) - 👁️‍🗨️ 0
 1. [nano-VNA-Resonance-Antenna](https://github.com/hamspiced/nano-VNA-Resonance-Antenna) - 👁️‍🗨️ 0
 1. [Tufty2040_Scripts](https://github.com/hamspiced/Tufty2040_Scripts) - 👁️‍🗨️ 0
 
 ## Contributors
-1. [Hamspiced](https://github.com/Hamspiced) - 💼 500
+1. [Hamspiced](https://github.com/Hamspiced) - 💼 501
 1. [equipter](https://github.com/equipter) - 💼 7
 1. [thatSFguy](https://github.com/thatSFguy) - 💼 3
 1. [meilily](https://github.com/meilily) - 💼 1
@@ -100,9 +100,9 @@ Stats provided by:
 1. /Hamspiced/piglet/releases - 🌍 36
 1. /Hamspiced/NFC-Resonant-Frequency-Amplifier - 🌍 24
 1. /Hamspiced/piglet/releases/tag/v3.11 - 🌍 16
-1. /Hamspiced/MichTastic_Node - 🌍 14
 1. /Hamspiced/Quadband_Card_Studio - 🌍 14
 1. /hamspiced/HID-Arduino-ESP32-AccessController - 🌍 11
+1. /Hamspiced/MichTastic_Node - 🌍 10
 1. /Hamspiced/piglet/blob/main/Images/BuiltPiglet.jpg - 🌍 8
 1. /Hamspiced/HID-Arduino-ESP32-AccessController - 🌍 8
 1. /Hamspiced/piglet/pulls - 🌍 7
@@ -111,15 +111,15 @@ Stats provided by:
 1. /Hamspiced/piglet/tree/main - 🌍 6
 1. /Hamspiced/piglet/blob/main/Images/Module_Arrangement.png - 🌍 6
 1. /Hamspiced/SplitFlapCounter - 🌍 6
-1. /hamspiced/MichTastic_Node - 🌍 5
+1. /hamspiced/NFC-Resonant-Frequency-Amplifier - 🌍 5
 1. /Hamspiced/hamspiced/blob/main/www.midwestgadgets.com - 🌍 5
-1. /hamspiced/NFC-Resonant-Frequency-Amplifier - 🌍 4
 1. /hamspiced/What-Is-This-Thing-I-Found - 🌍 4
 1. /Hamspiced/NFC-Resonant-Frequency-Amplifier/blob/main/Gerber Files/V2-1Repeater.zip - 🌍 3
+1. /Hamspiced/MichTastic_Node/blob/main/changelog.txt - 🌍 3
 1. /Hamspiced/Quadband_Card_Studio/releases/tag/v1.02 - 🌍 3
 1. /hamspiced/Quadband_Card_Studio - 🌍 3
 1. /hamspiced/The_Henthorne_Display - 🌍 3
-1. /Hamspiced/MichTastic_Node/blob/main/changelog.txt - 🌍 2
+1. /hamspiced/MichTastic_Node - 🌍 2
 1. /Hamspiced/MichTastic_Node/blob/main/Images/Front.png - 🌍 2
 1. /hamspiced/hamspiced - 🌍 2
 1. /Hamspiced/Quadband_Card_Studio/releases - 🌍 2
@@ -144,8 +144,6 @@ Stats provided by:
 1. /Hamspiced/hamspiced - 🌍 1
 1. /Hamspiced/Quadband_Card_Studio/blob/main/desktop/README.txt - 🌍 1
 1. /Hamspiced/Quadband_Card_Studio/releases/tag/v1.1.1 - 🌍 1
-1. /Hamspiced/ActiveProjects/blob/main/README.md - 🌍 1
-1. /hamspiced/ActiveProjects - 🌍 1
 1. /Hamspiced/8x32_WOPR_Display_With_IG_and_YT_Follower_Counter/releases/tag/v2.0 - 🌍 1
 1. /hamspiced/8x32_WOPR_Display_With_IG_and_YT_Follower_Counter - 🌍 1
 1. /Hamspiced/Badger2040Scripts - 🌍 1
@@ -157,8 +155,8 @@ Stats provided by:
 1. /Hamspiced/The_Henthorne_Display/tree/main/src/vendor - 🌍 1
 
 ## Top Referral Sources (14 day stats)
-1. github.com - 🌍 126
-1. Google - 🌍 61
+1. github.com - 🌍 125
+1. Google - 🌍 59
 1. midwestgadgets.org - 🌍 42
 1. youtube.com - 🌍 14
 1. Bing - 🌍 14
@@ -170,4 +168,4 @@ Stats provided by:
 1. tindie.com - 🌍 1
 
 ## Timestamp
-2026-11-29 00:37:37
+2026-11-30 00:47:49
