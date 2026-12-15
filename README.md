@@ -18,11 +18,11 @@ Stats provided by:
 [GitHub Stats Snatcher](https://github.com/RocketGod-git/statsnatcher)
 
 ### Most Starred
-1. [piglet](https://github.com/hamspiced/piglet) - ★ 305
+1. [piglet](https://github.com/hamspiced/piglet) - ★ 306
 1. [NFC-Resonant-Frequency-Amplifier](https://github.com/hamspiced/NFC-Resonant-Frequency-Amplifier) - ★ 52
 1. [MichTastic_Node](https://github.com/hamspiced/MichTastic_Node) - ★ 41
 1. [HID-Arduino-ESP32-AccessController](https://github.com/hamspiced/HID-Arduino-ESP32-AccessController) - ★ 29
-1. [hamspiced](https://github.com/hamspiced/hamspiced) - ★ 13
+1. [hamspiced](https://github.com/hamspiced/hamspiced) - ★ 14
 1. [Quadband_Card_Studio](https://github.com/hamspiced/Quadband_Card_Studio) - ★ 12
 1. [SplitFlapCounter](https://github.com/hamspiced/SplitFlapCounter) - ★ 8
 1. [ActiveProjects](https://github.com/hamspiced/ActiveProjects) - ★ 6
@@ -90,7 +90,7 @@ Stats provided by:
 1. [DiscordTOS](https://github.com/hamspiced/DiscordTOS) - 👁️‍🗨️ 0
 
 ## Contributors
-1. [Hamspiced](https://github.com/Hamspiced) - 💼 519
+1. [Hamspiced](https://github.com/Hamspiced) - 💼 520
 1. [equipter](https://github.com/equipter) - 💼 7
 1. [thatSFguy](https://github.com/thatSFguy) - 💼 3
 1. [meilily](https://github.com/meilily) - 💼 1
@@ -168,4 +168,4 @@ Stats provided by:
 1. tindie.com - 🌍 1
 
 ## Timestamp
-2026-12-14 16:25:23
+2026-12-15 16:35:43
