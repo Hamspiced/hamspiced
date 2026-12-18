@@ -54,32 +54,32 @@ Stats provided by:
 1. [twatch-ultra-field](https://github.com/hamspiced/twatch-ultra-field) - 🍴 0
 
 ### Most Cloned (14 day stats)
-1. [hamspiced](https://github.com/hamspiced/hamspiced) - 🔄 201
-1. [piglet](https://github.com/hamspiced/piglet) - 🔄 190
-1. [twatch-ultra-field](https://github.com/hamspiced/twatch-ultra-field) - 🔄 50
-1. [Quadband_Card_Studio](https://github.com/hamspiced/Quadband_Card_Studio) - 🔄 46
+1. [hamspiced](https://github.com/hamspiced/hamspiced) - 🔄 196
+1. [piglet](https://github.com/hamspiced/piglet) - 🔄 192
+1. [Quadband_Card_Studio](https://github.com/hamspiced/Quadband_Card_Studio) - 🔄 44
 1. [8x32_WOPR_Display_With_IG_and_YT_Follower_Counter](https://github.com/hamspiced/8x32_WOPR_Display_With_IG_and_YT_Follower_Counter) - 🔄 26
+1. [twatch-ultra-field](https://github.com/hamspiced/twatch-ultra-field) - 🔄 25
 1. [NFC-Resonant-Frequency-Amplifier](https://github.com/hamspiced/NFC-Resonant-Frequency-Amplifier) - 🔄 23
 1. [HID-Arduino-ESP32-AccessController](https://github.com/hamspiced/HID-Arduino-ESP32-AccessController) - 🔄 22
-1. [MichTastic_Node](https://github.com/hamspiced/MichTastic_Node) - 🔄 17
+1. [MichTastic_Node](https://github.com/hamspiced/MichTastic_Node) - 🔄 18
 1. [SplitFlapCounter](https://github.com/hamspiced/SplitFlapCounter) - 🔄 13
 1. [Badger2040Scripts](https://github.com/hamspiced/Badger2040Scripts) - 🔄 7
-1. [Tufty2040_Scripts](https://github.com/hamspiced/Tufty2040_Scripts) - 🔄 6
 1. [What-Is-This-Thing-I-Found](https://github.com/hamspiced/What-Is-This-Thing-I-Found) - 🔄 6
 1. [ActiveProjects](https://github.com/hamspiced/ActiveProjects) - 🔄 5
-1. [nano-VNA-Resonance-Antenna](https://github.com/hamspiced/nano-VNA-Resonance-Antenna) - 🔄 5
+1. [Tufty2040_Scripts](https://github.com/hamspiced/Tufty2040_Scripts) - 🔄 5
 1. [The_Henthorne_Display](https://github.com/hamspiced/The_Henthorne_Display) - 🔄 5
+1. [nano-VNA-Resonance-Antenna](https://github.com/hamspiced/nano-VNA-Resonance-Antenna) - 🔄 4
 1. [DiscordTOS](https://github.com/hamspiced/DiscordTOS) - 🔄 4
 
 ### Most Viewed (14 day stats)
-1. [piglet](https://github.com/hamspiced/piglet) - 👁️‍🗨️ 565
-1. [MichTastic_Node](https://github.com/hamspiced/MichTastic_Node) - 👁️‍🗨️ 39
+1. [piglet](https://github.com/hamspiced/piglet) - 👁️‍🗨️ 545
+1. [MichTastic_Node](https://github.com/hamspiced/MichTastic_Node) - 👁️‍🗨️ 40
 1. [Quadband_Card_Studio](https://github.com/hamspiced/Quadband_Card_Studio) - 👁️‍🗨️ 35
-1. [NFC-Resonant-Frequency-Amplifier](https://github.com/hamspiced/NFC-Resonant-Frequency-Amplifier) - 👁️‍🗨️ 31
+1. [NFC-Resonant-Frequency-Amplifier](https://github.com/hamspiced/NFC-Resonant-Frequency-Amplifier) - 👁️‍🗨️ 32
 1. [HID-Arduino-ESP32-AccessController](https://github.com/hamspiced/HID-Arduino-ESP32-AccessController) - 👁️‍🗨️ 20
-1. [hamspiced](https://github.com/hamspiced/hamspiced) - 👁️‍🗨️ 5
 1. [twatch-ultra-field](https://github.com/hamspiced/twatch-ultra-field) - 👁️‍🗨️ 5
 1. [The_Henthorne_Display](https://github.com/hamspiced/The_Henthorne_Display) - 👁️‍🗨️ 4
+1. [hamspiced](https://github.com/hamspiced/hamspiced) - 👁️‍🗨️ 3
 1. [SplitFlapCounter](https://github.com/hamspiced/SplitFlapCounter) - 👁️‍🗨️ 3
 1. [What-Is-This-Thing-I-Found](https://github.com/hamspiced/What-Is-This-Thing-I-Found) - 👁️‍🗨️ 3
 1. [Badger2040Scripts](https://github.com/hamspiced/Badger2040Scripts) - 👁️‍🗨️ 3
@@ -90,7 +90,7 @@ Stats provided by:
 1. [8x32_WOPR_Display_With_IG_and_YT_Follower_Counter](https://github.com/hamspiced/8x32_WOPR_Display_With_IG_and_YT_Follower_Counter) - 👁️‍🗨️ 0
 
 ## Contributors
-1. [Hamspiced](https://github.com/Hamspiced) - 💼 522
+1. [Hamspiced](https://github.com/Hamspiced) - 💼 523
 1. [equipter](https://github.com/equipter) - 💼 7
 1. [thatSFguy](https://github.com/thatSFguy) - 💼 3
 1. [meilily](https://github.com/meilily) - 💼 1
@@ -99,20 +99,20 @@ Stats provided by:
 1. [dkhanbot](https://github.com/dkhanbot) - 💼 1
 
 ## Top Referral Paths (14 day stats)
-1. /hamspiced/piglet - 🌍 181
+1. /hamspiced/piglet - 🌍 174
 1. /Hamspiced/piglet - 🌍 132
+1. /Hamspiced/piglet/releases/tag/v3.11 - 🌍 18
 1. /Hamspiced/Quadband_Card_Studio - 🌍 18
 1. /Hamspiced/piglet/tree/main - 🌍 16
-1. /Hamspiced/piglet/releases/tag/v3.11 - 🌍 15
-1. /Hamspiced/NFC-Resonant-Frequency-Amplifier - 🌍 15
-1. /Hamspiced/piglet/releases - 🌍 14
+1. /Hamspiced/NFC-Resonant-Frequency-Amplifier - 🌍 16
 1. /Hamspiced/piglet/tree/main/web-flasher - 🌍 13
 1. /Hamspiced/piglet/tree/main/Images - 🌍 13
-1. /Hamspiced/piglet/blob/main/Images/Board1.jpg - 🌍 12
+1. /Hamspiced/piglet/releases - 🌍 12
 1. /Hamspiced/piglet/blob/main/Images/BuiltPiglet.jpg - 🌍 10
 1. /hamspiced/HID-Arduino-ESP32-AccessController - 🌍 10
-1. /Hamspiced/piglet/tree/main/PCB Files - 🌍 8
-1. /Hamspiced/MichTastic_Node - 🌍 8
+1. /Hamspiced/piglet/blob/main/Images/Board1.jpg - 🌍 9
+1. /Hamspiced/MichTastic_Node - 🌍 9
+1. /Hamspiced/piglet/blob/main/Images/Board2.jpg - 🌍 8
 1. /hamspiced/NFC-Resonant-Frequency-Amplifier - 🌍 7
 1. /hamspiced/Quadband_Card_Studio - 🌍 7
 1. /hamspiced/MichTastic_Node - 🌍 6
@@ -121,7 +121,6 @@ Stats provided by:
 1. /Hamspiced/Quadband_Card_Studio/releases/tag/v1.2.1 - 🌍 5
 1. /Hamspiced/MichTastic_Node/blob/main/Images/Front.png - 🌍 4
 1. /Hamspiced/MichTastic_Node/tree/main/Previous Revisions - 🌍 4
-1. /Hamspiced/hamspiced - 🌍 4
 1. /Hamspiced/MichTastic_Node/blob/main/Images/Back.png - 🌍 3
 1. /hamspiced/What-Is-This-Thing-I-Found - 🌍 3
 1. /hamspiced/Badger2040Scripts - 🌍 3
@@ -130,6 +129,7 @@ Stats provided by:
 1. /Hamspiced/MichTastic_Node/blob/main/Images/Pinout.png - 🌍 2
 1. /Hamspiced/MichTastic_Node/blob/main/Michtastic_V2.1.zip - 🌍 2
 1. /Hamspiced/MichTastic_Node/tree/main - 🌍 2
+1. /Hamspiced/hamspiced - 🌍 2
 1. /Hamspiced/SplitFlapCounter - 🌍 2
 1. /Hamspiced/twatch-ultra-field - 🌍 2
 1. /Hamspiced/twatch-ultra-field/tree/main/firmware/twatch_ultra - 🌍 2
@@ -162,16 +162,16 @@ Stats provided by:
 1. /Hamspiced/twatch-ultra-field/releases/tag/v0.1.0-alpha.1 - 🌍 1
 
 ## Top Referral Sources (14 day stats)
-1. github.com - 🌍 161
-1. Google - 🌍 87
-1. midwestgadgets.org - 🌍 57
-1. youtube.com - 🌍 34
-1. search.brave.com - 🌍 12
-1. DuckDuckGo - 🌍 9
-1. Bing - 🌍 5
-1. pigflasher.midwestgadgets.com - 🌍 3
+1. github.com - 🌍 157
+1. Google - 🌍 86
+1. midwestgadgets.org - 🌍 54
+1. youtube.com - 🌍 35
+1. search.brave.com - 🌍 11
+1. DuckDuckGo - 🌍 10
+1. Bing - 🌍 3
 1. reddit.com - 🌍 3
+1. pigflasher.midwestgadgets.com - 🌍 2
 1. chatgpt.com - 🌍 1
 
 ## Timestamp
-2026-12-17 16:55:07
+2026-12-18 17:04:24
